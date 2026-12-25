@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kuesioner website SPJ</title>
+<meta name="claude:search" content="Kuesioner System Usability Scale (SUS) berbahasa Indonesia untuk website furnitur CV Sumber Pinus Jaya. Responden mengisi 10 pernyataan dengan skala 1 sampai 5, lalu mengirim jawabannya lewat WhatsApp. Tampilan hijau tua dan putih dengan gambar kursi kayu.">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10201b);--ink:light-dark(#15302a,#eaf3ee);--soft:light-dark(#edf4f0,#1a3029);--line:light-dark(#8aa399,#5d7a6f);--dark:#1b4339;--kayu:#d99a55;--err:light-dark(#b3261e,#ffb4a9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:auto;padding:24px 16px 56px}
+h1{font-size:clamp(32px,7vw,46px);line-height:1.08;margin:0 0 12px;text-wrap:balance}h2{font-size:22px;margin:36px 0 8px}p{margin:0 0 12px}
+:focus-visible{outline:3px solid var(--kayu);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<style>
+header{background:var(--dark);color:#fff}header>div{max-width:720px;margin:auto;padding:32px 16px 0;display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:16px;align-items:end}
+header p{padding-bottom:20px}header svg{display:block;width:100%}
+.buka{display:inline-block;background:var(--kayu);color:#1c1206;font-weight:700;padding:11px 18px;border-radius:8px;text-decoration:none;margin-bottom:28px}
+@media(max-width:480px){header>div{grid-template-columns:minmax(0,1fr) 96px}}
+</style>
+<header><div><div><h1>Bagaimana website SPJ menurut Anda?</h1>
+<p>Coba dulu website CV Sumber Pinus Jaya sekitar 3 menit: buka Store, pilih satu kursi, lalu buka Contact. Setelah itu isi 10 pernyataan di bawah.</p>
+<a class="buka" href="https://spjteakfurniture.com" target="_blank" rel="noopener">Buka website SPJ</a></div>
+<svg viewBox="0 0 150 230" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M34 18Q75 6 116 18" stroke="#e7b377" stroke-width="13"/><path d="M36 20L42 134M114 20L108 134" stroke="#d99a55" stroke-width="10"/><path d="M53 24L56 104M68 22L69 104M83 22L82 104M98 24L95 104" stroke="#c98843" stroke-width="7"/><path d="M42 108H108" stroke="#d99a55" stroke-width="9"/><path d="M42 146L34 226M108 146L116 226" stroke="#a96d30" stroke-width="11"/><path d="M28 150L22 228M122 150L128 228" stroke="#d99a55" stroke-width="12"/></g><path d="M34 128H116L136 152H14Z" fill="#e7b377"/><path d="M14 152H136V163H14Z" fill="#b87936"/></svg></div></header>
+<style>
+label.t{display:block;font-weight:600;margin-top:16px}input[type=text],textarea,select{width:100%;font:inherit;color:inherit;background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:11px 12px;min-height:46px;margin-top:6px}
+fieldset{border:0;margin:0 0 12px;padding:16px;background:var(--soft);border-radius:10px}legend{float:left;width:100%;font-weight:600;padding:0;margin-bottom:12px}
+.s{clear:both;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.s label{position:relative;cursor:pointer}.s input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.s span{display:grid;place-items:center;height:48px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);font-weight:700}.s input:checked+span{background:var(--dark);border-color:var(--kayu);color:#fff;box-shadow:inset 0 0 0 1px var(--kayu)}.s input:focus-visible+span{outline:3px solid var(--kayu);outline-offset:2px}
+.u{display:flex;justify-content:space-between;font-size:14px;margin-top:8px}.kurang{outline:2px solid var(--err)}
+#pesan{font-weight:600;min-height:26px;margin-top:16px}.aksi{display:grid;gap:10px;margin-top:8px}.aksi a,.aksi button{font:inherit;font-weight:700;min-height:50px;border-radius:8px;display:grid;place-items:center;text-decoration:none;cursor:pointer}
+.aksi a{background:var(--dark);color:#fff;border:1.5px solid var(--line)}.aksi button{background:none;color:inherit;border:1.5px solid var(--line)}
+#hasil{white-space:pre-wrap;background:var(--soft);padding:16px;border-radius:10px;overflow-wrap:anywhere}
+</style>
+<main><p>Kuesioner ini untuk laporan Kerja Praktek Habib Abdullah Faqih, Sistem Informasi Udinus Kediri. Isi sesuai yang Anda rasakan. Tidak ada jawaban benar atau salah.</p>
+<h2>Tentang Anda</h2>
+<label class="t" for="nama">Nama atau inisial</label><input type="text" id="nama" autocomplete="off">
+<label class="t" for="kerja">Pekerjaan atau jabatan</label><input type="text" id="kerja" autocomplete="off">
+<label class="t" for="peran">Anda mengisi sebagai</label><select id="peran"><option value="">Pilih</option><option>Owner</option><option>Admin</option><option>Karyawan</option><option>Calon pembeli</option></select>
+<h2>10 pernyataan</h2><p>Tekan angka 1 sampai 5. Angka 1 berarti jelek (sangat tidak setuju), angka 5 berarti baik (sangat setuju).</p>
+<div id="soal"></div>
+<label class="t" for="saran">Saran untuk website (boleh kosong)</label><textarea id="saran" rows="3"></textarea>
+<p id="pesan" role="status"></p>
+<div class="aksi"><a id="wa" href="https://wa.me/6282337123533" target="_blank" rel="noopener">Kirim lewat WhatsApp</a><button id="salin" type="button">Salin jawaban</button></div>
+<p style="margin-top:14px">Chat ke Habib (0823-3712-3533) akan terbuka dengan jawaban yang sudah terisi. Tekan tombol kirim di WhatsApp supaya jawabannya sampai.</p>
+<div id="hasil" hidden></div></main>
+<script>{
+const Q=['Saya ingin sering menggunakan website ini.', 'Saya merasa website ini sederhana.', 'Saya merasa website ini mudah digunakan.', 'Saya bisa menggunakan website ini tanpa bantuan orang teknis.', 'Saya merasa fitur-fitur website ini saling terhubung dengan baik.', 'Saya merasa tampilan dan cara kerja website ini konsisten.', 'Saya rasa kebanyakan orang akan cepat memahami website ini.', 'Saya merasa cara memakai website ini mudah ditebak.', 'Saya merasa percaya diri menggunakan website ini.', 'Saya bisa langsung menggunakan website ini tanpa belajar hal baru.'];
+const $=i=>document.getElementById(i),T=['nama','kerja','peran','saran'];
+$('soal').innerHTML=Q.map((q,i)=>`<fieldset id="f${i+1}"><legend>${i+1}. ${q}</legend><div class="s">${[1,2,3,4,5].map(n=>`<label><input type="radio" name="q${i+1}" id="q${i+1}_${n}" value="${n}" aria-label="${n}"><span>${n}</span></label>`).join('')}</div><div class="u"><span>1 = jelek</span><span>5 = baik</span></div></fieldset>`).join('');
+const jawab=()=>Q.map((_,i)=>document.querySelector(`[name=q${i+1}]:checked`)?.value||'');
+const isi=()=>{const d=new Date(),p=n=>String(n).padStart(2,'0');return `Kuesioner SUS website SPJ\nTanggal: ${p(d.getDate())}-${p(d.getMonth()+1)}-${d.getFullYear()}\nNama: ${$('nama').value.trim()}\nPekerjaan: ${$('kerja').value.trim()}\nSebagai: ${$('peran').value}\nJawaban: ${jawab().map((v,i)=>`${i+1}=${v}`).join(' ')}\nSaran: ${$('saran').value.trim()||'-'}`};
+const cek=()=>{const j=jawab(),k=j.map((v,i)=>v?0:i+1).filter(Boolean);j.forEach((v,i)=>$('f'+(i+1)).classList.toggle('kurang',!v));
+ const t=['nama','kerja','peran'].find(i=>!$(i).value.trim());
+ if(t){$('pesan').textContent='Lengkapi dulu nama, pekerjaan, dan peran Anda.';$(t).focus();return false}
+ if(k.length){$('pesan').textContent='Belum dijawab: nomor '+k.join(', ')+'.';$('f'+k[0]).scrollIntoView({block:'center'});return false}
+ $('pesan').textContent='';return true};
+$('wa').addEventListener('click',e=>{if(!cek()){e.preventDefault();return}$('wa').href='https://wa.me/6282337123533?text='+encodeURIComponent(isi())});
+$('salin').addEventListener('click',async()=>{if(!cek())return;const s=isi();$('hasil').hidden=false;$('hasil').textContent=s;try{await navigator.clipboard.writeText(s);$('pesan').textContent='Jawaban tersalin. Tempel di chat Habib.'}catch{$('pesan').textContent='Tekan lama teks di bawah untuk menyalin.'}});
+$('soal').addEventListener('change',e=>e.target.closest('fieldset').classList.remove('kurang'));
+const mulai=d=>{if(d?.t)T.forEach((i,n)=>$(i).value=d.t[n]);d?.j?.forEach((v,i)=>{if(v)$(`q${i+1}_${v}`).checked=true})};
+window.claude?.hot?.snapshot(()=>({t:T.map(i=>$(i).value),j:jawab()}));
+window.claude?.hot?.ready?window.claude.hot.ready(mulai):mulai(window.claude?.hot?.data);
+}</script></body></html>
